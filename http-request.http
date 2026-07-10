@@ -1,0 +1,28 @@
+### Send Notification
+POST http://localhost:8080/api/notifications
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "title": "Welcome",
+  "body": "Welcome to the notification system.",
+  "channels": [
+    "EMAIL",
+    "SMS",
+    "PUSH",
+    "IN_APP"
+  ]
+}
+
+### Send Email Notification
+POST http://localhost:8080/api/notifications
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "title": "Password Reset",
+  "body": "Click the link to reset your password.",
+  "channels": [
+    "EMAIL"
+  ]
+}
